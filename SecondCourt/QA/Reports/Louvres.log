@@ -1,0 +1,17 @@
+start 5.03
+before ['play', 'CANVAS', None, '', '', '小青，妈今晚出不了院了。']
+flash ['play', 'CANVAS', None, '', '', '小青，妈今晚出不了院了。']
+From flash [0, 0, 1]
+after ['play', 'CANVAS', None, '', '', '蓝布帘子后头，有张单子，你替我找出来。']
+shut ['play', 'CANVAS', None, '', '', '蓝布帘子后头，有张单子，你替我找出来。']
+reopen ['play', 'CANVAS', None, '', '', '听见对门停了针，先把门带上。']
+hall ['play', 'CANVAS', None, '', '', '']
+shallow ['play', 'CANVAS', None, '', '', '等她接着踩，你再出去。']
+third ['play', 'CANVAS', None, '', '', '等她接着踩，你再出去。']
+agree ['play', 'CANVAS', None, '', '', '']
+beam0 ['play', 'CANVAS', None, '', '', '']
+beam1 ['play', 'CANVAS', None, '', '', '']
+beam2 ['play', 'CANVAS', None, '', '', '']
+After 309 acknowledges the paper [0, 0, 0]
+PASS short sweep, held flashlight, lamp, dim return, consent stays open.
+errors 0

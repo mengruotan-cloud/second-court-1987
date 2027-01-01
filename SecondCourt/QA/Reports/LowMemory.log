@@ -1,0 +1,22 @@
+start 4.55
+MEMORY {'quality': 1, 'megs': 557, 'a': 433, 'still': 124, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Roster', 'Resin', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+MEMORY {'quality': 1, 'megs': 557, 'a': 433, 'still': 124, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Roster', 'Resin', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+near1 ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+pencil ['inspect', None, 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+child ['inspect', None, 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+MEMORY {'quality': 1, 'megs': 557, 'a': 433, 'still': 124, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Roster', 'Resin', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+spool1 ['inspect', None, 'Door307', '按 Tab 翻到那张铅笔拓片，看看背面。', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+PASS progress intact when exiting title settings
+log THREE.WebGLRenderer: Context Lost.
+fallback ['lost', None, 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+MEMORY {'quality': 0, 'megs': 282, 'a': 191, 'still': 90, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Resin', 'Roster', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+MEMORY {'quality': 0, 'megs': 282, 'a': 191, 'still': 90, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Resin', 'Roster', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+near0 ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+pencil ['inspect', None, 'Door307', '', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+child ['inspect', None, 'Door307', '', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+MEMORY {'quality': 0, 'megs': 282, 'a': 191, 'still': 90, 'kept': ['Calendar', 'Card87', 'Card87B', 'Cassette', 'CassetteB', 'CassetteRead', 'Doorcard305', 'Doorcard309', 'Doorcard310', 'Letter', 'Luggage', 'Move', 'Notice', 'Proof', 'ProofB', 'Resin', 'Roster', 'SlipA', 'SlipB', 'TraceFish', 'TraceFishB', 'Twins', 'TwinsB', 'Wait', 'WitnessLine'], 'error': 0}
+spool0 ['inspect', None, 'Door307', '按 Tab 翻到那张铅笔拓片，看看背面。', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+litebulb ['play', 'CANVAS', 'Door307', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+litebook ['book', None, 'Door307', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+PASS context loss and reduced-memory restore, paper fronts, backs and room lights
+errors 0

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>对门也在听　｜　同机位灯光试镜</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f1e1c1;--ink:#0b1110;--faint:#b8afa0;--red:#d78459;--gold:#ebc798;--line:#c9ad8638;--serif:'STZhongsong','Songti SC',SimSun,serif}
+html{background:#0a0f0f;color:var(--paper);font:15px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 75% 34%,#17201d,#0d1413 51%,#0a0f0f);min-height:100vh}
+main{max-width:1890px;padding:clamp(16px,3.4vh,50px) 4vw;margin:0 auto}
+a,button{user-select:none;color:inherit;cursor:pointer;border:0;outline-offset:4px;background:none;padding:0;letter-spacing:.085em;font:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:1px solid var(--red)}
+a:hover,button:hover{color:white}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(18px,3vh,40px)}
+.heading{display:flex;align-items:center;gap:clamp(12px,2vw,40px)}
+h1{margin:0;font:clamp(23px,2.2vw,40px)/1.3 var(--serif);letter-spacing:.16em}
+.heading i{height:1.45em;width:1px;background:var(--line)}
+small{font-size:.85em;letter-spacing:.16em;color:var(--faint)}
+.play{padding:.48em 1.27em;border:1px solid #b99870;color:#ecd1a8;font:15px/1.5 var(--serif);letter-spacing:.15em;white-space:nowrap}
+.play:hover{background:#ebc798;color:#19170f}
+.layout{display:grid;grid-template-columns:clamp(169px,16vw,268px) 1fr;gap:2.4vw}
+aside{display:flex;flex-direction:column}
+.site{font:13px/1.5 var(--serif);margin:2px 0 1.1em;color:var(--gold);letter-spacing:.21em}
+.site:before{content:'';display:inline-block;vertical-align:middle;width:23px;height:2px;background:var(--red);margin-right:10px}
+nav{border-top:1px solid var(--line)}
+nav button{position:relative;display:flex;align-items:center;gap:1.07em;width:100%;text-align:left;border-bottom:1px solid var(--line);min-height:clamp(37px,5.65vh,62px);font:clamp(14px,1.1vw,22px)/1.35 var(--serif);color:#d8cbb4;padding:.65em .48em}
+nav button b{color:#a69a87;font:13px/1.3 Georgia}
+nav button[aria-pressed=true]{background:linear-gradient(90deg,#c7976340,#a7815212);color:#ffdfb4}
+nav button[aria-pressed=true] b{color:var(--red)}
+nav button[aria-pressed=true]:before{content:'';position:absolute;left:0;width:2px;background:#d69060;top:21%;bottom:21%}
+.historic{margin-top:auto;padding-top:2.3em;font:14px/1.8 var(--serif);letter-spacing:.13em;color:#8f8877}
+article{min-width:0}
+figure{margin:0;isolation:isolate;position:relative;cursor:ew-resize;touch-action:none;overflow:hidden;aspect-ratio:16/9;background:#0e1210;width:100%;box-shadow:0 22px 61px -22px #000b}
+figure img{user-select:none;pointer-events:none;display:block;height:100%;width:100%;object-fit:cover;position:absolute;left:0;top:0}
+figure:after{content:'';position:absolute;inset:0;border:1px solid #e9d0a625;pointer-events:none}
+#left{clip-path:inset(0 calc(100% - var(--split,0%)) 0 0)}
+#bar{position:absolute;top:0;bottom:0;width:1px;left:var(--split,0%);background:#ffe8b9bd;box-shadow:0 0 6px #0008}
+#bar:after{content:"‹　›";display:grid;place-items:center;width:43px;height:43px;background:#121712d6;color:#f1daba;font:22px Georgia;border-radius:100%;border:1px solid #ffe3a698;position:absolute;top:50%;transform:translate(-50%,-50%)}
+#dark,#lit{position:absolute;top:1.15em;background:#080c0cb8;border:1px solid #f2debf35;color:#fff0d3;font:13px/1.6 var(--serif);padding:.32em .76em;letter-spacing:.13em;text-shadow:0 1px 4px black;pointer-events:none}
+#lit{right:1.1em}#dark{left:1.1em}
+figure:not(.cut) #bar,figure:not(.cut) #dark{display:none}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:1.6em;margin-top:2.06vh}
+#lights{display:flex;gap:.35em;flex-wrap:wrap}
+#lights button,.compare{padding:.44em .91em;white-space:nowrap;border:1px solid var(--line);background:#0a1311a6;color:#c7bda6;font:clamp(14px,1.12vw,20px)/1.55 var(--serif)}
+#lights button:hover,.compare:hover{border-color:var(--gold)}
+#lights button[aria-pressed=true]{border-color:#ddbf8a85;background:#e5cca1;color:#181711}
+.compare{margin-left:auto;background:none;color:var(--faint);font-size:14px}
+.compare[aria-pressed=true]{color:#f5cc94;border-color:#c9a97a87}
+.compare:disabled{color:#787970;cursor:default}
+.desc{display:flex;justify-content:space-between;align-items:start;gap:2em;margin-top:1.4em;padding-top:1.15em;border-top:1px solid var(--line);color:var(--faint)}
+#caption{font:clamp(15px,1.13vw,22px)/1.7 var(--serif);letter-spacing:.08em;color:#d8c9b0}
+.hint{font-size:13px;color:#aaa492;text-align:right;line-height:1.88}
+@media(max-width:1080px){.layout{grid-template-columns:160px 1fr;gap:2vw}.tools{gap:.61em}#lights button,.compare{padding:.47em .58em}.desc{flex-direction:column;gap:.31em}.hint{text-align:left}.historic{display:none}}
+@media(orientation:portrait),(max-width:880px){main{padding:3.6vw}header{margin-bottom:1.2em}.layout{display:flex;flex-direction:column;gap:1.4em}.site{display:none}aside{order:2}nav{display:grid;grid-template-columns:repeat(3,1fr);column-gap:.55em}nav button{gap:.48em;padding:.94em .55em;font-size:14px;letter-spacing:0}.tools{margin-top:1em;flex-wrap:wrap}.compare{margin-left:0}#lights button{padding:.45em .76em}.hint{font-size:12px}#caption{font-size:15px}figure{max-height:none}.heading small{font-size:12px}.heading i{height:16px}.play{font-size:14px;padding:.44em .71em}.desc{margin-top:1em;padding-top:.89em}}
+@media(max-width:580px){h1{font-size:20px}.heading{gap:7px}.play{font-size:13px;letter-spacing:.03em;padding:.35em .58em}.heading small{letter-spacing:0}#dark,#lit{font-size:11px;top:.7em;padding:.17em .41em}.tools #lights{display:grid;grid-template-columns:repeat(5,1fr);width:100%}#lights button{font-size:13px;padding:.52em .29em;letter-spacing:0}nav button{font-size:13px;padding-inline:.24em}nav button b{font-size:12px}.compare{width:100%}.hint{display:none}#bar:after{font-size:15px;width:29px;height:29px}}
+</style>
+<main>
+<header><div class="heading"><h1>对门也在听</h1><i></i><small>灯光试镜</small></div><a class="play" href="House307.html">进入游戏　→</a></header>
+<div class="layout">
+<aside><div class="site">家属二舍</div><nav id="shots" aria-label="地点"></nav><div class="historic">北岭量具厂<br>一九八七年十二月</div></aside>
+<article>
+<figure id="photo" class="cut" tabindex="0" aria-label="拖动对比窗光和当前照明">
+<img id="right" alt=""><img id="left" alt="同机位的熄灯画面"><div id="bar"></div>
+<span id="dark">熄灯</span><span id="lit"></span></figure>
+<div class="tools"><div id="lights" role="group" aria-label="照明选择"></div><button class="compare" id="compare" aria-pressed="true">关闭对照</button></div>
+<div class="desc"><div id="caption" aria-live="polite"></div><div class="hint">← → 换景　·　F 手电　G 调焦　L 屋灯<br>拖动画面比较亮度。游戏中两种灯可以同时开。</div></div>
+</article>
+</div>
+</main>
+<script>
+const scenes=DATA,lights=['熄灯','手电近照','手电常用','手电远照','开灯'];
+const $=id=>document.getElementById(id);
+let n=0,k=2,prev=2,split=.435,cut=true,drag=null,room=0;
+function buttons(node,texts,fn){
+ texts.forEach((v,i)=>{let b=document.createElement('button');b.innerHTML=v;b.onclick=()=>fn(i);node.appendChild(b)})
+}
+function press(parent,i){[...$(parent).children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))}
+function level(v){
+ split=Math.min(.92,Math.max(.08,v));$('photo').style.setProperty('--split',cut&&k?100*split+'%':'0%');
+ $('dark').style.opacity=split<.19?'0':'1';$('lit').style.opacity=cut&&k&&split>.76?'0':'1'
+}
+function light(i){
+ k=i;if(i>0&&i<4)prev=i;
+ let a=scenes[n],img='data:image/jpeg;base64,';
+ $('right').src=img+a[2][k];$('right').alt=a[0]+'　'+lights[k]+'实机截图';
+ $('lit').textContent=lights[k];press('lights',k);
+ $('photo').classList.toggle('cut',cut&&k!==0);
+ $('compare').disabled=!k;$('compare').textContent=k&&cut?'关闭对照':'对照窗光';
+ $('compare').setAttribute('aria-pressed',String(cut&&k!==0));level(split)
+}
+function place(i){
+ n=(i+scenes.length)%scenes.length;press('shots',n);
+ $('caption').textContent=scenes[n][1];$('left').src='data:image/jpeg;base64,'+scenes[n][2][0];light(k)
+}
+buttons($('shots'),scenes.map((a,i)=>'<b>'+String(i+1).padStart(2,'0')+'</b>'+a[0]),place);buttons($('lights'),lights,light);
+$('compare').onclick=()=>{cut=!cut;light(k)};
+const stage=$('photo'),slide=e=>{const box=stage.getBoundingClientRect();level((e.clientX-box.left)/box.width)};
+stage.onpointerdown=e=>{if(e.button!==0)return;drag=e.pointerId;stage.setPointerCapture(drag);if(!cut||!k){cut=true;light(k||prev)}slide(e)};
+stage.onpointermove=e=>{if(e.pointerId===drag)slide(e)};
+stage.onpointerup=stage.onpointercancel=()=>{drag=null};
+window.onkeydown=e=>{
+ if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.code==='ArrowRight')place(n+1);else if(e.code==='ArrowLeft')place(n-1);
+ else if(e.code==='KeyF')light(k>0&&k<4?0:prev);
+ else if(e.code==='KeyL')light(k===4?0:4);
+ else if(e.code==='KeyG')light(prev%3+1);
+ else if(e.code==='ArrowUp'||e.code==='ArrowDown'){if(!cut||!k){cut=true;light(k||prev)}level(split+(e.code==='ArrowUp'?.1:-.1))}
+ else if(e.code==='Space'&&document.activeElement===stage&&k){cut=!cut;light(k)}
+ else return;e.preventDefault()
+};
+place(0)
+</script>
+</html>

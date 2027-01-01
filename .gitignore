@@ -1,0 +1,17 @@
+# Generated outside the source tree when assembling a release
+/SecondCourt/SourceArt/Court.bin
+/SecondCourt/SourceArt/Court.bin.*.partial
+/SecondCourt/SHA256SUMS.txt
+/模型/
+/对门也在听.html
+/灯光试镜.html
+/对门也在听_场景演示.mp4
+/对门也在听.exe
+/dist/
+/_build/
+**/.venv/
+**/__pycache__/
+*.pyc
+*.blend1
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+Source pass: 231 assemblies, 2656270 triangles, 37 clips
+triangles 2656270 opposed 0 degenerate 0
+Door A: no click animation, 28 deg/s squeal, 1.2s coast, step positions and 4.5s return OK
+Silent passage through the swing OK
+308: cadence failure/retry, retreat, latch, manual swing OK
+Wheel, drawer, 6 pipe phrases with incorrect input and retry, hatch OK
+306: hinged leaf, 3 wheels, lid interlock, persistence, power OK
+3 distinct filing decisions, resubmission lock & stair loop OK
+All three withheld statements, wrong evidence, grab limits & physical stair exit OK
+20,000 collision steps OK
+96 route combinations checked (6 cords x 2 inspection decisions x 2 listening decisions x 4 reports)
+64,000 collision steps on floors 1 and 2 checked
+All 16 relay variants passed: gating, stairs, wrong/overlapping digits, redial, saves, mic and receiver.
+PASS paper fish 72 routes, snap order / release debounce / reply delay / coda
+PASS 72 upper window cases: three households, beam and corridor, quick sweep, cooldown, consent, floor isolation, 15-120 Hz
+PASS 3D tape, 18 lighting and frame-rate cases, save, coda and reset
+PASS shared game logic and exported mesh streams

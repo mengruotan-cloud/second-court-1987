@@ -1,0 +1,15 @@
+start 5.5
+drawer ['play', 'CANVAS', 'Tape', '', '左键拿起磁带', '小青，妈今晚出不了院了。']
+A ['inspect', None, 'Tape', '', '左键拿起磁带', '小青，妈今晚出不了院了。']
+B ['inspect', None, 'Tape', '', '左键拿起磁带', '小青，妈今晚出不了院了。']
+score ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+inspectText ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+book ['book', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+lit-A ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+lit-B ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+known ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+paper ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+portrait ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+landscape ['inspect', None, 'Drawer', '磁带上写着“西组”。拿回三〇七，放进日历下的收录机。', '按住左键向上推回抽屉', '小青，妈今晚出不了院了。']
+PASS 3D cassette, drawer, close, revisit, front, back, window, torch, book, mobile, reload
+errors 0

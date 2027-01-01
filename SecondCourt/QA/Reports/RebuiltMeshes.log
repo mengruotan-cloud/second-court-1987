@@ -1,0 +1,9 @@
+triangles per export 1562806 1562806
+attribute deltas X Y Z NX NY NZ U V LightmapU LightmapV RGB
+max [0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00 0.00000000e+00 1.90734863e-06 1.43051147e-06
+ 1.90734863e-06 1.43051147e-06 0.00000000e+00 0.00000000e+00
+ 0.00000000e+00] changed [     0.      0.      0.      0.      0.      0. 156602. 155804. 156602.
+ 155804.      0.      0.      0.]
+materials with max > 0.0005 0 []
+triangles 1562806 opposed 0 degenerate 0

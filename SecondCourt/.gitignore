@@ -1,0 +1,10 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+node_modules/
+__pycache__/
+SourceArt/Rebuilt/
+QA/checks/

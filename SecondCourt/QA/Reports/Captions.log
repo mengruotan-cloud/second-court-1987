@@ -1,0 +1,11 @@
+start 3.55
+night0 ['cover', None, None, '', '', '']
+night1 ['cover', None, None, '', '', '']
+night2 ['cover', None, None, '', '', '']
+night3 ['cover', None, None, '', '', '']
+silent ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+tape ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '六年前那天，烟直往走廊里灌。']
+back ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '六年前那天，烟直往走廊里灌。']
+endofB ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '可每年一到这天，水房那几根管子，还是响。']
+PASS No AudioContext / subtitles / resume / MotherC
+errors 0

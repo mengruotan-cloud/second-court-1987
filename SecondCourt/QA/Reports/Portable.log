@@ -1,0 +1,10 @@
+start 5.28
+title 
+room 
+plan 
+closer 
+resume 
+torch 
+save 
+PASS standalone release start, controls, settings, local save and reload
+errors 0

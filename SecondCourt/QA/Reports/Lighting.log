@@ -1,0 +1,189 @@
+start 5.2
+cover0 ['cover', None, None, '', '', '']
+PHOTO cover0 18.34 12 0.012
+cover1 ['cover', None, None, '', '', '']
+PHOTO cover1 22.622 13 0.001
+coverFar ['cover', None, None, '', '', '']
+PHOTO coverFar 21.201 13 0.011
+coverNear ['cover', None, None, '', '', '']
+PHOTO coverNear 24.696 16 0.0003
+cover2 ['cover', None, None, '', '', '']
+PHOTO cover2 32.363 22 0.0
+cover3 ['cover', None, None, '', '', '']
+PHOTO cover3 29.343 19 0.0
+begin ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+PHOTO begin 30.917 26 0.0047
+both ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+PHOTO both 51.511 45 0.0005
+roomon ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+PHOTO roomon 43.199 34 0.0003
+litrestore ['play', 'CANVAS', 'Door307', '', '靠近把手\u3000·\u3000三〇七', '蓝布帘子后头，有张单子，你替我找出来。']
+PHOTO litrestore 43.446 34 0.0009
+pullfocus ['play', 'CANVAS', 'Switch', '', '左键关灯\u3000·\u3000拉绳', '蓝布帘子后头，有张单子，你替我找出来。']
+fishDark ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO fishDark 19.517 15 0.0248
+fishFlash ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO fishFlash 39.199 31 0.0071
+fishNear ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO fishNear 48.897 39 0.0019
+fishFar ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO fishFar 32.315 27 0.0141
+LENS fish flood/normal/spot 48.9 39.2 32.31
+fishLit ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO fishLit 38.628 30 0.0057
+RATIO fish 2.01 1.98
+doorDark ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO doorDark 19.902 18 0.0049
+doorFlash ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO doorFlash 29.673 24 0.0012
+doorNear ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO doorNear 35.442 29 0.0007
+doorFar ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO doorFar 26.108 23 0.0023
+LENS door flood/normal/spot 35.44 29.67 26.11
+doorLit ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO doorLit 42.205 35 0.0
+RATIO door 1.49 2.12
+curtainDark ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO curtainDark 21.06 15 0.0067
+curtainFlash ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO curtainFlash 27.016 21 0.0044
+curtainLit ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO curtainLit 33.696 26 0.0
+RATIO curtain 1.28 1.6
+hallDark ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO hallDark 21.675 15 0.0177
+hallFlash ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO hallFlash 28.57 21 0.0082
+hallNear ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO hallNear 33.617 25 0.0036
+hallFar ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO hallFar 25.509 19 0.0126
+LENS hall flood/normal/spot 33.62 28.57 25.51
+hallLit ['play', 'CANVAS', None, '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO hallLit 42.966 30 0.0021
+RATIO hall 1.32 1.98
+sewDark ['play', 'CANVAS', 'BalanceWheel', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO sewDark 32.033 24 0.0007
+sewFlash ['play', 'CANVAS', 'BalanceWheel', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO sewFlash 38.663 32 0.0002
+sewNear ['play', 'CANVAS', 'BalanceWheel', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO sewNear 42.942 35 0.0001
+sewFar ['play', 'CANVAS', 'BalanceWheel', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO sewFar 35.952 31 0.0003
+LENS sew flood/normal/spot 42.94 38.66 35.95
+sewLit ['play', 'CANVAS', 'BalanceWheel', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO sewLit 42.449 35 0.0
+RATIO sew 1.21 1.33
+waterDark ['play', 'CANVAS', 'Valve', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO waterDark 30.432 31 0.0004
+waterFlash ['play', 'CANVAS', 'Valve', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO waterFlash 46.09 39 0.0001
+waterNear ['play', 'CANVAS', 'Valve', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO waterNear 54.329 47 0.0001
+waterFar ['play', 'CANVAS', 'Valve', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO waterFar 40.822 34 0.0002
+LENS water flood/normal/spot 54.33 46.09 40.82
+waterLit ['play', 'CANVAS', 'Valve', '', '按住左键向左拨开蓝布帘', '听见对门停了针，先把门带上。']
+PHOTO waterLit 60.378 56 0.0001
+RATIO water 1.51 1.98
+fishboxDark ['play', 'CANVAS', 'Night78', '', '左键端起饭盒', '']
+PHOTO fishboxDark 23.271 24 0.0183
+fishboxFlash ['play', 'CANVAS', 'Night78', '', '左键端起饭盒', '']
+PHOTO fishboxFlash 35.169 30 0.0006
+fishboxNear ['play', 'CANVAS', 'Night78', '', '左键端起饭盒', '']
+PHOTO fishboxNear 42.994 40 0.0002
+fishboxFar ['play', 'CANVAS', 'Night78', '', '左键端起饭盒', '']
+PHOTO fishboxFar 30.177 26 0.0011
+LENS fishbox flood/normal/spot 42.99 35.17 30.18
+fishboxLit ['play', 'CANVAS', 'Night78', '', '左键端起饭盒', '']
+PHOTO fishboxLit 46.876 46 0.0005
+RATIO fishbox 1.51 2.01
+stoveDark ['play', 'CANVAS', 'Night3', '', '左键端起饭盒', '']
+PHOTO stoveDark 17.971 13 0.0285
+stoveFlash ['play', 'CANVAS', 'Night3', '', '左键端起饭盒', '']
+PHOTO stoveFlash 26.745 16 0.0174
+stoveNear ['play', 'CANVAS', 'Night3', '', '左键端起饭盒', '']
+PHOTO stoveNear 30.214 19 0.0117
+stoveFar ['play', 'CANVAS', 'Night3', '', '左键端起饭盒', '']
+PHOTO stoveFar 24.469 15 0.0229
+LENS stove flood/normal/spot 30.21 26.75 24.47
+stoveLit ['play', 'CANVAS', 'Night3', '', '左键端起饭盒', '']
+PHOTO stoveLit 27.699 19 0.0089
+RATIO stove 1.49 1.54
+bedDark ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO bedDark 33.15 31 0.0002
+bedFlash ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO bedFlash 39.808 35 0.0001
+bedNear ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO bedNear 44.434 39 0.0001
+bedFar ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO bedFar 37.157 33 0.0002
+LENS bed flood/normal/spot 44.43 39.81 37.16
+bedLit ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO bedLit 46.866 44 0.0
+RATIO bed 1.2 1.41
+passageDark ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO passageDark 25.215 22 0.0004
+passageFlash ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO passageFlash 32.937 31 0.0003
+passageNear ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO passageNear 38.84 36 0.0002
+passageFar ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO passageFar 28.988 26 0.0003
+LENS passage flood/normal/spot 38.84 32.94 28.99
+passageLit ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO passageLit 56.824 41 0.0
+RATIO passage 1.31 2.25
+pegsDark ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO pegsDark 24.422 18 0.0021
+pegsFlash ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO pegsFlash 33.342 25 0.0006
+pegsNear ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO pegsNear 39.278 28 0.0004
+pegsFar ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO pegsFar 29.087 23 0.0011
+LENS pegs flood/normal/spot 39.28 33.34 29.09
+pegsLit ['play', 'CANVAS', None, '', '左键端起饭盒', '']
+PHOTO pegsLit 37.377 28 0.0
+RATIO pegs 1.37 1.53
+deskDark ['play', 'CANVAS', 'Night18', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO deskDark 25.39 20 0.0024
+deskFlash ['play', 'CANVAS', 'Night18', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO deskFlash 34.379 30 0.0004
+deskNear ['play', 'CANVAS', 'Night18', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO deskNear 39.694 33 0.0002
+deskFar ['play', 'CANVAS', 'Night18', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO deskFar 30.758 28 0.0006
+LENS desk flood/normal/spot 39.69 34.38 30.76
+deskLit ['play', 'CANVAS', 'Night18', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO deskLit 38.485 31 0.0001
+RATIO desk 1.35 1.52
+lowerDark ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO lowerDark 25.591 21 0.0005
+lowerFlash ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO lowerFlash 33.325 30 0.0004
+lowerLit ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO lowerLit 57.162 40 0.0
+RATIO lower 1.3 2.23
+reelsDark ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO reelsDark 19.16 17 0.0154
+reelsFlash ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO reelsFlash 30.78 25 0.0027
+reelsNear ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO reelsNear 36.828 30 0.001
+reelsFar ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO reelsFar 26.423 23 0.0069
+LENS reels flood/normal/spot 36.83 30.78 26.42
+reelsLit ['play', 'CANVAS', None, '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO reelsLit 34.339 31 0.0008
+RATIO reels 1.61 1.79
+slideDark ['play', 'CANVAS', 'Night52', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO slideDark 24.651 25 0.0186
+slideFlash ['play', 'CANVAS', 'Night52', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO slideFlash 31.798 30 0.0018
+slideLit ['play', 'CANVAS', 'Night52', '', '左键提起听筒 · 听值班录音', '楼下值班室那个小总机，你还会接吧？']
+PHOTO slideLit 36.643 35 0.0007
+RATIO slide 1.29 1.49
+PASS lighting / selection / cord / snapshot / 3 floors
+errors 0

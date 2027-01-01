@@ -1,0 +1,7 @@
+start 5.0
+confirm ['settings', None, None, '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+cover ['cover', None, None, '', '靠近把手\u3000·\u3000三〇七', '小青，妈今晚出不了院了。']
+relay ['play', 'CANVAS', 'Night68', '', '按住左键向右拖\u3000·\u3000转动话筒，找到跑道的方向', '']
+night ['play', 'CANVAS', None, '', '', '']
+PASS progress file / validation / cancel / import preview / main and coda / lamp and lens / reload / endings and tape
+errors 0

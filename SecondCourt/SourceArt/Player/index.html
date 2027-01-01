@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<title>对门也在听　｜　二舍 · 点名</title>
+<style>/*STYLE*/</style></head>
+<body>
+<canvas id="play" tabindex="0" aria-label="第一人称三维场景"></canvas>
+<section id="loading">
+ <div class="scroll"><div class="smalltrack">北 岭 量 具 厂　 /　家 属 二 舍</div>
+ <h1>对门也在听</h1><div class="line"><i id="bar"></i></div><p id="loadText">正在接通三楼的灯线</p><button id="liteStart" class="hide">加载很慢？用低显存模式重开</button></div>
+</section>
+<section id="cover" class="hide">
+ <div class="front">
+  <div class="smalltrack"><b class="dash"></b>北 岭 量 具 厂　 /　家 属 二 舍</div>
+  <h1>对门也在听</h1>
+  <div class="chapter"><span>二舍</span><span>夜里点名</span></div>
+  <p class="verse">一九八七年十二月十七日　夜<br>母亲住院了。她让我回三〇七，<br>替她交一张迟了六年的回执。</p>
+  <div id="sceneLight" role="group" aria-label="新游戏的灯光"><span>开局灯光</span><button id="startDark" aria-pressed="true">熄灯</button><button id="startLit" aria-pressed="false">留灯</button><button id="startTorch" aria-pressed="false" aria-label="开局手电，可与屋灯同时使用">手电</button><em>F 手电　L 拉灯</em></div>
+  <div id="actions">
+   <button class="primary hide" id="resumeGame">接着查下去</button>
+   <button class="primary" id="enter">走进三〇七</button>
+   <button class="frame hide" id="goRace">两张票</button>
+   <button id="configure">操作与设置</button>
+  </div>
+  <div id="collected"></div>
+ </div>
+ <footer><span>建议佩戴耳机　·　含微弱灯光闪动，可在设置中关闭</span><span id="version">三层调查　 /　西组</span></footer>
+</section>
+<main id="hud" class="hide">
+ <div id="place"></div>
+ <div id="goal"></div>
+ <div id="dot"></div>
+ <div id="aim"></div>
+ <div id="meters"></div>
+ <div id="tip"></div>
+ <div id="noise"></div>
+ <div id="subtitle"></div>
+ <div id="controls"></div>
+ <div id="saving"></div>
+ <div id="touchUI">
+   <div id="pad"><b></b></div>
+   <button data-k="KeyF">手电</button><button id="touchBeam" class="hide" data-k="KeyG">调光</button><button data-k="KeyL">屋灯</button><button data-k="KeyC">蹲</button><button data-k="Tab">簿</button><button data-k="KeyH">？</button><button data-k="Escape">Ⅱ</button>
+   <div id="touchAct"><button data-k="Focus">看</button><button data-k="Use">握</button></div>
+ </div>
+</main>
+<div id="inspect" class="hide">
+  <canvas id="paper"></canvas>
+  <div id="objectTitle"></div>
+  <div id="objectRead"></div>
+  <div class="bottom"><span>拖动旋转　·　滚轮缩放</span><button id="inspectTorch" class="hide">F　开手电</button><button id="flip">空格　翻面</button><button id="read">释文</button><button id="take">收好　↵</button></div>
+</div>
+<div id="lockUi" class="hide">
+  <div id="lockTop"><div class="meta">赵 秉 义　　／　　行 李 牌</div><span id="lockNote">头一位　家里几口人　　　后两位　分房排第几</span></div>
+  <div id="lockControls"></div>
+  <div id="lockFoot"><span>上下划动拨轮　·　1 / 2 / 3 顺拨　·　Q / W / E 逆拨　·　H 线索</span><button class="frame" id="leaveLock">起身　↵</button></div>
+</div>
+<div id="modal" class="hide"></div>
+<div id="ending" class="hide"></div>
+<div id="shade"></div>
+<!--ASSETS-->
+<script>/*CODE*/</script>
+</body></html>

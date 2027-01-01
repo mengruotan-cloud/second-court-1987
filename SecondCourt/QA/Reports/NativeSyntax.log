@@ -1,0 +1,5 @@
+C++ syntax after UE annotations removed 0 []
+declared 66 native 64 missing set() extra {'ACourtGameMode', 'StaticClass', 'ACourtPawn'}
+all fixed runtime references 56 19 missing assets set()
+audio []
+maps and Python parsed

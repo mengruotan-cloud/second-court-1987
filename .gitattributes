@@ -1,0 +1,17 @@
+# Preserve exact UTF-8, test fixtures, generated assets and mixed platform scripts.
+* -text
+*.jpg binary
+*.ico binary
+*.wav binary
+*.zip binary
+*.wasm binary
+*.mp4 binary
+*.blend binary
+*.fbx binary
+*.glb binary
+*.geometry.json binary
+SecondCourt/SourceArt/Maps/* linguist-generated
+SecondCourt/SourceArt/Wav/* linguist-generated
+SecondCourt/SourceArt/Player/Published.geometry.json linguist-generated
+SecondCourt/QA/Reports/* linguist-generated
+SecondCourt/QA/Tables/* linguist-generated
